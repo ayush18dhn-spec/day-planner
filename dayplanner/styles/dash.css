@@ -1,0 +1,209 @@
+.stApp{
+    background-color: #F8FAFC;
+    color:#1F2937 ;
+}
+/* SIDEBAR */
+div[data-testid="stSidebarContent"]{
+    background-color: #1E293B ;
+
+}
+section[data-testid="stSidebar"] div[data-testid="stMarkdownContainer"] p {
+    color: white;
+        font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: bold
+}
+/* BUTTON */
+div[data-testid="stButton"] { 
+    background-color: #3B82F6;
+}
+/* INPUT BOX */
+div[data-testid="stTextInput"],
+div[data-testid="stDateInput"],
+div[data-testid="stNumberInput"],
+div[data-testid="stSelectbox"],
+div[data-testid="stSlider"]{
+    background-color: #FFFFFF ;
+    color:#1F2937 ;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    background-color: aliceblue;
+    border-radius: 20px;
+    margin: 10px;
+    padding: 25px;
+}
+/* input[data-testid="stDateInputField"],
+input[data-testid="stTextInputField"],
+input[data-testid="stNumberInputField"],
+input[data-testid="stSelectboxField"],
+input[data-testid="stSliderField"] {
+    font-size: 20px;
+    font-family: "Times New Roman", Times, serif;
+    color: #1F2937;
+    border-radius: 10px;
+    padding: 10px;
+    border: none;
+}
+input[data-testid="stDateInputField"] {
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: "Times New Roman", Times, serif;
+    color: #1F2937;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    border: none;
+} */
+/* MARKDOWN */
+/* div [data-testid="stMarkdownContainer"] p{
+    color:#1F2937 ;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: bold; 
+}*/
+div[data-testid="stMainBlockContainer"] div[data-testid="stMarkdownContainer"] p {
+    color:#1F2937 ;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: bold
+}
+
+/* HEADER AND SUBHEADER  */
+h1 span{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 100px;
+    font-weight: bold;
+    color:#1F2937 ;
+}
+h3 span{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 60px;
+    font-weight: bold; 
+    color:#1F2937 ; 
+}
+div[data-testid="stTextInput"] input {
+    padding: 100px;
+}
+li {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    color: black;
+}
+
+/* .stApp{
+    background-color:#fff9f9;
+    font-family: 'Inter', sans-serif;
+    color: black;
+}
+
+ 
+div[data-testid="stTextInput"],
+div[data-testid="stDateInput"],
+div[data-testid="stNumberInput"],
+div[data-testid="stSelectbox"],
+div[data-testid="stSlider"]{
+    font-family: 'Inter', sans-serif;
+    font-size: 25px;
+    background-color: rgb(156, 156, 180);
+    color: black;
+    border-radius: 30px;
+    cursor: pointer;
+    padding: 20px;
+    border: none;
+    width: 850px;
+    justify-content: center;
+    align-items: center;
+
+}
+div[data-testid="stTextInput"]:hover,
+div[data-testid="stDateInput"]:hover,
+div[data-testid="stNumberInput"]:hover,
+div[data-testid="stSelectbox"]:hover,
+div[data-testid="stSlider"]:hover{
+
+    transform:translateY(-2px);
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+div[data-testid="stTextInput"] label p,
+div[data-testid="stDateInput"] label p,
+div[data-testid="stNumberInput"] label p,
+div[data-testid="stSelectbox"] label p,
+div[data-testid="stSlider"] label p{ 
+    font-family: 'Inter', sans-serif;
+    font-size: 25px; 
+    background-color: rgb(156, 156, 180);
+    color: black;  
+}
+div[data-testid="stTextInput"] input,
+div[data-testid="stDateInput"] input,
+div[data-testid="stNumberInput"] input{
+    font-family: 'Inter', sans-serif;
+    font-size: 25px;
+    background-color: transparent;
+    border:none;
+}
+div[data-testid="stTextInput"]:active,
+div[data-testid="stDateInput"]:active,
+div[data-testid="stNumberInput"]:active,
+div[data-testid="stSelectbox"]:active,
+div[data-testid="stSlider"]:active{
+    font-family: 'Inter', sans-serif;
+    font-size: 25px; 
+    background-color:black ;
+    color: rgb(156, 156, 180);
+
+}
+div[data-testid="stTextInput"]:active label p,
+div[data-testid="stDateInput"]:active label p,
+div[data-testid="stNumberInput"]:active label p,
+div[data-testid="stSelectbox"]:active label p,
+div[data-testid="stSlider"]:active label p{
+    font-family: 'Inter', sans-serif;
+    font-size: 25px; 
+    background-color:black ;
+    color: rgb(156, 156, 180);
+    transition: 0.5ms;
+}
+div[data-testid="stMetric"]{
+    color: black;
+    background-color:rgb(156, 156, 180);
+    border-radius: 40px;
+    width: 600px;
+    padding: 50px;
+    border: 3px;
+}
+div[data-testid="stMetricLabel"],
+div[data-testid="stMetricValue"]{
+    font-family: sans-serif;
+    color: black;
+    font-size: 20px;
+
+}
+
+div[data-testid="stMarkdownContainer"] p{
+    display: flex;
+    font-size:25px;
+    color:black;
+    font-family:'Times New Roman', Times, serif;
+    align-items: center;
+    justify-content: center;
+ }   */
+
+
+/* div[data-testid="stTextInput"] { }
+div[data-testid="stTextArea"] { }
+div[data-testid="stNumberInput"] { }
+div[data-testid="stDateInput"] { }
+div[data-testid="stTimeInput"] { }
+div[data-testid="stSelectbox"] { }
+div[data-testid="stMultiSelect"] { }
+div[data-testid="stRadio"] { }
+div[data-testid="stCheckbox"] { }
+div[data-testid="stMetric"]{ }
+div[data-testid="stSlider"] { }
+div[data-testid="stButton"] { }
+div[data-testid="stFileUploader"] { }
+div[data-testid="stColorPicker"] {  */
+/* div[data-testid="stAppViewContainer"] h1 { }   st.title 
+div[data-testid="stAppViewContainer"] h2 { }    st.header 
+div[data-testid="stAppViewContainer"] h3 { }   st.subheader */
